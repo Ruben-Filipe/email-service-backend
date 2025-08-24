@@ -1,5 +1,5 @@
 name: Pipeline to run unit tests
-dadas
+
 on: 
   push:
   pull_request:
@@ -13,7 +13,7 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v4
 
-      - name: Set up Node.js 
+      - name: Set up Node.jsx 
         uses: actions/setup-node@v4
         with:
           node-version: '22'
